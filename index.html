@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Baby ❤️</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 25px 15px;
+    font-family: Georgia, serif;
+    background: #180006;
+    color: #fff0f0;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+/* Background image */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background:
+      linear-gradient(rgba(30,0,8,.85), rgba(30,0,8,.92)),
+      url("background.jpg") center/cover no-repeat;
+    z-index: -1;
+}
+
+h1 {
+    color: #ff637e;
+    font-size: 35px;
+    margin-top: 20px;
+    text-shadow: 0 0 15px #ff003c;
+}
+
+.rose {
+    font-size: 35px;
+    margin: 15px;
+    animation: float 2s infinite alternate;
+}
+
+@keyframes float {
+    from { transform: translateY(0); }
+    to { transform: translateY(-10px); }
+}
+
+.subtitle {
+    color: #ffc0cb;
+    font-style: italic;
+    font-size: 17px;
+}
+
+.container {
+    max-width: 650px;
+    margin: 25px auto;
+}
+
+.point {
+    background: rgba(110, 0, 30, .65);
+    border: 1px solid #a52a45;
+    padding: 17px;
+    margin: 14px 0;
+    border-radius: 15px;
+    font-size: 17px;
+    line-height: 1.6;
+    box-shadow: 0 0 12px rgba(255,0,60,.15);
+    transition: .3s;
+}
+
+.point:hover {
+    transform: scale(1.03);
+    background: rgba(160, 0, 40, .8);
+}
+
+button {
+    background: #a00030;
+    color: white;
+    border: 1px solid pink;
+    padding: 15px 30px;
+    border-radius: 30px;
+    font-size: 18px;
+    margin: 20px;
+    cursor: pointer;
+    box-shadow: 0 0 15px #ff1744;
+}
+
+button:hover {
+    background: #e60045;
+}
+
+#kisses {
+    font-size: 35px;
+    margin: 20px;
+    min-height: 50px;
+}
+
+.special {
+    color: #ff8098;
+    font-size: 30px;
+    font-weight: bold;
+    margin: 35px 0;
+    text-shadow: 0 0 15px red;
+}
+
+footer {
+    color: pink;
+    margin: 35px 0;
+}
+</style>
+</head>
+
+<body>
+
+<div class="rose">🌹 ❤️ 🌹</div>
+
+<h1>My Baby ❤️</h1>
+
+<p class="subtitle">
+A little place filled with all my love for you...
+</p>
+
+<div class="container">
+
+<div class="point">
+💗 I LOVE YOU, MY BABY. You are so special to me.
+</div>
+
+<div class="point">
+🎶 I love your voice, your smile and everything about you.
+</div>
+
+<div class="point">
+👑 You are the best boy in the world.
+</div>
+
+<div class="point">
+🥺 I know how much you long for true love, and I understand your feelings.
+</div>
+
+<div class="point">
+❤️ I will travel through life's journey with you, no matter how difficult the world becomes.
+</div>
+
+<div class="point">
+🤝 I will always want to hold your hands and walk beside you.
+</div>
+
+<div class="point">
+💕 I love everything about you — your voice, your eyes, your belly 😋, your height, your weight, your mouth 💋 and every little thing that makes you YOU!
+</div>
+
+<div class="point">
+💖 You are the one I dream of building a beautiful life with.
+</div>
+
+<div class="point">
+🤭 And please, don't let ego come between us. Always treat me with love, care and understanding, okay?
+</div>
+
+</div>
+
+<div class="rose">🌹 🌹 🌹</div>
+
+<button onclick="showKisses()">
+Press for My Kisses 💋
+</button>
+
+<div id="kisses"></div>
+
+<div class="special">
+My Favourite Purusa 🤭❤️
+</div>
+
+<div class="rose">
+💋 💗 🥰 💋
+</div>
+
+<footer>
+Forever filled with love ❤️ <br>
+You are my favourite person 💕
+</footer>
+
+<script>
+function showKisses() {
+    const kisses = document.getElementById("kisses");
+
+    kisses.innerHTML = "💋 😘 💋 😘 💋 ❤️";
+
+    for (let i = 0; i < 12; i++) {
+        const kiss = document.createElement("span");
+        kiss.innerHTML = " 💋 ";
+        kiss.style.fontSize = "30px";
+        kisses.appendChild(kiss);
+    }
+}
+</script>
+
+</body>
+</html>
